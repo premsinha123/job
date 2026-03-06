@@ -1,5 +1,6 @@
-  echo "Compiling java program.."
-  javac demo.java
-  echo "Running java program"
-  java demo
-  echo "Success"
+public class demo {
+    public static void main(String[] args) {
+        // Print the message to the console
+        System.out.println("Hello, World!");
+    }
+}
